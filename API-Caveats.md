@@ -12,6 +12,6 @@ Due to certain sections of the Sub-surface railway (H&C, District, Circle, Metro
 - Bayswater
 - Notting Hill Gate
 
-These will get resolved when the 4LM project delivers new signalling across those lines \
+This will get resolved when the 4LM project delivers new signalling across those lines
 
 [Source](https://techforum.tfl.gov.uk/t/issue-with-station-arrivals-call/1611/4?u=zackaryh8)
