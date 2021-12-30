@@ -1,5 +1,5 @@
 ### Links
-[API Wrapper Docs](https://tfldoc.dparture.cc/) - Provides documentation for this wrapper
+[API Wrapper Docs](https://zackaryh8.github.io/tfl-api-wrapper/) - Provides documentation for this wrapper
 
 [TfL Unified API](https://api.tfl.gov.uk/) - All documentation regarding the TfL Unified API
 
